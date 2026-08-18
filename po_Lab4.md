@@ -99,7 +99,7 @@ classDiagram
 ## <img src="https://img.icons8.com/color/48/source-code.png" alt="Piktogram kod zrodlowy" width="24" /> Kod źródłowy
 
 
-### <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="Piktogram C++" width="24" /> C++/JAVA
+### <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="Piktogram C++" width="24" /> C++
 
 ```cpp
 // ==========================================
@@ -256,9 +256,6 @@ int main() {
 ```
 
 ```
-
-```java
-	// Kod źródłowy w języku Java (np. main.java, Urzadzenie.java, Zarowka.java, Silnik.java, Grzejnik.java, KontrolerMocy.java)
 
 ```
 
