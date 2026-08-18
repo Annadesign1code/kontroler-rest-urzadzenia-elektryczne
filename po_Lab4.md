@@ -295,34 +295,7 @@ Moc: 2070.00 W
 [![Upload ZIP](https://img.shields.io/badge/Upload-PO_KowalskiJan_Lab4.zip-2ea44f?logo=icloud&logoColor=white)](https://upload2.pelo.com.pl) [zawartość, uzupełniony TEN plik oraz podfolder LAB4 z plikami zródłowymi]
 
 
-## <img src="https://img.icons8.com/color/48/approval.png" alt="Piktogram ocena prowadzacego" width="24" /> Ocena prowadzącego
 
-| Element oceny | Punkty maks. | Punkty uzyskane |
-|---|---:|---:|
-| Poprawność działania | 5 |  |
-| Zastosowanie OOP | 5 |  |
-| Jakość kodu | 3 |  |
-| Terminowość oddania | 2 |  |
-| **Suma** | **15** |  |
-
-Skala oceniania:
-
-| Zakres % | Punkty | Ocena |
-|---|---|---|
-| 0–50% | 0–7 | 2.0 |
-| 51–60% | 8–9 | 3.0 |
-| 61–70% | 10–11 | 3.5 |
-| 71–80% | 12 | 4.0 |
-| 81–90% | 13 | 4.5 |
-| 91–100% | 14–15 | 5.0 |
-
-OCENA:...
-
-Uwagi prowadzącego:
-
-................................................................................
-
-................................................................................
 
 
 
