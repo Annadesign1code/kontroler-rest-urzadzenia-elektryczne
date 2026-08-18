@@ -291,8 +291,7 @@ Moc: 2070.00 W
 
 
 
-## Przesłanie pliu do oceny:
-[![Upload ZIP](https://img.shields.io/badge/Upload-PO_KowalskiJan_Lab4.zip-2ea44f?logo=icloud&logoColor=white)](https://upload2.pelo.com.pl) [zawartość, uzupełniony TEN plik oraz podfolder LAB4 z plikami zródłowymi]
+
 
 
 
